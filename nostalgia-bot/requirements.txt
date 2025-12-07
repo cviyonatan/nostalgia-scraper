@@ -1,6 +1,0 @@
-requests
-pillow
-exifread
-lxml
-beautifulsoup4
-opencv-python-headless
